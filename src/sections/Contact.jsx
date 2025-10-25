@@ -44,7 +44,10 @@ export default function Contacto() {
             </div>
             <div className="flex items-center gap-3">
               <Clock className="text-yellow-400" />
-              <span>Lunes a Sábado: 8:00 a.m. - 6:00 p.m.</span>
+              <span>
+                Lunes a Viernes: 8:00 a.m. - 6:00 p.m. Sábados: 8:00 a.m. - 2:00
+                p.m.
+              </span>
             </div>
           </div>
         </motion.div>
