@@ -36,7 +36,7 @@ export default function Contacto() {
             </div>
             <div className="flex items-center gap-3">
               <Mail className="text-yellow-400" />
-              <span>ferreteriamortiño@gmail.com</span>
+              <span>ferreteriaelmortinocali@gmail.com</span>
             </div>
             <div className="flex items-center gap-3">
               <MapPin className="text-yellow-400" />

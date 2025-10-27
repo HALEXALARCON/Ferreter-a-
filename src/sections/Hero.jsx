@@ -3,7 +3,7 @@ export default function Hero() {
     <section
       className="relative flex flex-col items-center justify-center h-screen text-center text-white"
       style={{
-        backgroundImage: "url('/ferreteria.jpg')", // asegúrate que el nombre coincide
+        backgroundImage: "url('/ferreteria.jpeg')", // asegúrate que el nombre coincide
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat",
